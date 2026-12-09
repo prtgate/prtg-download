@@ -1,5 +1,9 @@
 # PRTG 26.3.122 Download for Windows — Free 100 Sensors
 
+![version](https://img.shields.io/badge/version-26.3.122-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-Windows_MSI-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 PRTG watches a network through sensors. Each sensor is one check against one target — ping, an SNMP OID, a WMI class, an HTTP request, a SQL query, a port — and the free edition ships 100 of them without an expiry date. The core server runs as a Windows service, keeps configuration in a local object store and serves its web console on 8080, with HTTPS on 8443. Remote Probes connect back to the core on TCP 23560 and can sit in another subnet or behind a firewall, which is how branch sites get monitored without a VPN tunnel per device. Auto-discovery walks IP ranges, SNMP credentials and Active Directory groups, then proposes sensors for whatever answers.
 
 <p align="center">
@@ -51,7 +55,7 @@ The installer is large, so a mismatch usually means a cut connection. Re-downloa
 4. Open the web console and run auto-discovery against one subnet.
 5. Review the proposed sensors and add them — a careless "add all" can burn the 100-sensor budget on one switch.
 
-## What it does
+## Key Features
 
 - 100 free sensors, each a ping, SNMP, WMI, HTTP, SQL, port or script check
 - Remote Probes that collect from other subnets over TCP 23560
